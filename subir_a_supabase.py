@@ -230,8 +230,8 @@ def main():
     parser = argparse.ArgumentParser(description="Subir tesis a Supabase")
     parser.add_argument("--cantidad", type=int, default=100,
                         help="Cuántas tesis subir en esta corrida (default: 100)")
-    parser.add_argument("--lote", type=int, default=50,
-                        help="Tamaño del lote por petición (default: 50)")
+    parser.add_argument("--lote", type=int, default=5,
+                        help="Tamaño del lote por petición (default: 5)")
     parser.add_argument("--dry-run", action="store_true",
                         help="Simular sin subir nada")
     args = parser.parse_args()
